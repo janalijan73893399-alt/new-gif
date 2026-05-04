@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teddy Gift For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- VIDEO 1: BACKGROUND -->
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="vide1.mp4" type="video/mp4">
+    </video>
+
+    <!-- STEP 1 -->
+    <div id="step1" class="step active">
+        <div class="container">
+            <img src="roz4 - Copy.jpeg" class="teddy" alt="Teddy">
+            <h1>Enter Your Name</h1>
+            <input type="text" id="nameInput" placeholder="Type your name here...">
+            <button onclick="nextStep(2)">Next Step →</button>
+        </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div id="step2" class="step">
+        <div class="container">
+            <h1 id="welcomeName">Hello!</h1>
+            <img src="roz4.jpeg" class="gift-box" alt="Gift">
+            <button onclick="nextStep(3)">Open Gift 🧸</button>
+        </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div id="step3" class="step">
+        <div class="container">
+            <img src="frind for ever.jpeg" class="teddy" alt="Teddy">
+            <h1 id="finalName">Dear Friend</h1>
+            
+            <div class="gallery">
+                <img src="roz4.jpeg" alt="Pic 1">
+                <img src="roz4 - Copy.jpeg" alt="Pic 2">
+                <img src="roz4.jpeg" alt="Pic 3">
+            </div>
+            
+            <!-- VIDEO 2: GIFT CARD WALI -->
+            <video class="gift-video" autoplay muted loop playsinline>
+                <source src="vide2.mp4" type="video/mp4">
+            </video>
+            
+            <div class="final-message">
+                <h2 id="giftMessage">Long Life & Happiness!</h2>
+                <p>May Allah bless you always ❤️</p>
+            </div>
+            <button onclick="nextStep(1)">🔄 Start Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
